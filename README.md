@@ -161,9 +161,7 @@ Open `analysis_model.ipynb` in Jupyter and run all cells. This regenerates the m
 
 ## 👤 Author
 
-**Tuhin Roy**
-BCA Student, JIS University, Kolkata
-Interested in Data Analytics, SQL, and AI/ML
+**Srijita Das**
 
 - GitHub: [Srijitaa Das](https://github.com/your-username)
 
